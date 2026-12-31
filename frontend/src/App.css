@@ -1,0 +1,170 @@
+.chat {
+  width: min(720px, 100%);
+  height: min(850px, 100vh);
+  min-height: 500px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  background: #111827;
+  border: 1px solid #293244;
+  border-radius: 16px;
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #293244;
+}
+
+.chat-header h1,
+.chat-header p {
+  margin: 0;
+}
+
+.chat-header h1 {
+  color: #f3f4f6;
+  font-size: 20px;
+}
+
+.chat-header p,
+.hint {
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #34d399;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 22px 4px;
+}
+
+.welcome {
+  margin: auto;
+  color: #9ca3af;
+}
+
+.message {
+  max-width: 85%;
+  padding: 12px 15px;
+  border-radius: 14px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.message p {
+  margin: 4px 0 0;
+  line-height: 1.5;
+}
+
+.message-label {
+  color: #a5b4fc;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.message.user {
+  align-self: flex-end;
+  background: #3730a3;
+  color: #fff;
+}
+
+.message.assistant {
+  align-self: flex-start;
+  background: #1f2937;
+  color: #e5e7eb;
+}
+
+.composer {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 10px;
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 12px;
+}
+
+.composer textarea {
+  flex: 1;
+  resize: none;
+  border: 0;
+  outline: 0;
+  color: #f3f4f6;
+  background: transparent;
+  font: inherit;
+}
+
+.composer button {
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  background: #4f46e5;
+  font: inherit;
+  cursor: pointer;
+}
+
+.composer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.hint {
+  margin: 8px 2px 0;
+}
+
+.error {
+  color: #fca5a5;
+}
+
+.message-content > :first-child {
+  margin-top: 4px;
+}
+
+.message-content > :last-child {
+  margin-bottom: 0;
+}
+
+.message-content p {
+  margin: 8px 0;
+}
+
+.message-content pre {
+  overflow-x: auto;
+  padding: 10px;
+  border-radius: 8px;
+  background: #111827;
+}
+
+.message-content code {
+  overflow-wrap: anywhere;
+}
+
+.message-content .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+}
+
+@media (max-width: 600px) {
+  .chat {
+    height: 100vh;
+    min-height: 0;
+    padding: 16px;
+    border: 0;
+    border-radius: 0;
+  }
+}
